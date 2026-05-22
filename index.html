@@ -4,64 +4,43 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Guake Needle Felting</title>
-
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- HERO SECTION -->
     <section class="hero">
 
         <div class="overlay"></div>
 
         <header>
             <h1>Guake Needle Felting</h1>
-
             <nav>
                 <a href="#">Inicio</a>
-                <a href="#">Servicios</a>
-                <a href="#">Portafolio</a>
-                <a href="#">Contacto</a>
+                <a href="#servicios">Servicios</a>
+                <a href="#portafolio">Portafolio</a>
+                <a href="#contacto">Contacto</a>
             </nav>
         </header>
 
         <div class="hero-content">
-
-            <h2>
-                Arte artesanal convertido en experiencias únicas
-            </h2>
-
-            <p>
-                Figuras personalizadas hechas en needle felting con una
-                experiencia visual interactiva y moderna.
-            </p>
-
-            <button>
+            <h2>Arte artesanal convertido en experiencias únicas</h2>
+            <p>Figuras personalizadas hechas en needle felting con una experiencia visual interactiva y moderna.</p>
+            <button onclick="document.getElementById('portafolio').scrollIntoView({behavior:'smooth'})">
                 Explorar colección
             </button>
-
         </div>
 
-        <!-- CANVAS THREE.JS -->
         <canvas class="webgl"></canvas>
 
     </section>
 
-    <!-- QUIENES SOMOS -->
     <section class="about">
-
         <h2>¿Quiénes Somos?</h2>
-
-        <p>
-            Guake es un emprendimiento artesanal enfocado en la creación
-            de figuras únicas hechas a mano utilizando needle felting.
-        </p>
-
+        <p>Guake es un emprendimiento artesanal enfocado en la creación de figuras únicas hechas a mano utilizando needle felting.</p>
     </section>
 
-    <!-- SERVICIOS -->
-    <section class="services">
+    <section class="services" id="servicios">
 
         <div class="card">
             <h3>Productos Personalizados</h3>
@@ -77,6 +56,108 @@
 
     </section>
 
+    <section class="section portfolio" id="portafolio">
+
+        <div class="portfolio-header">
+            <p class="portfolio-subtitle">PORTAFOLIO VISUAL</p>
+            <h2>Proyectos Destacados</h2>
+        </div>
+
+        <div class="portfolio-grid">
+
+            <div class="portfolio-card">
+                <img src="./images/project1.jpg" alt="Proyecto 1">
+                <div class="portfolio-info">
+                    <h3>Needle Art</h3>
+                    <p>Encargo #1</p>
+                </div>
+            </div>
+
+            <div class="portfolio-card">
+                <img src="images/projects2.jpg" alt="Proyecto 2">
+                <div class="portfolio-info">
+                    <h3>Needle Art</h3>
+                    <p>Encargo #2</p>
+                </div>
+            </div>
+
+            <div class="portfolio-card">
+                <img src="images/projects3.jpg" alt="Proyecto 3">
+                <div class="portfolio-info">
+                    <h3>Needle Art</h3>
+                    <p>Encargo #3</p>
+                </div>
+            </div>
+
+            <div class="portfolio-card">
+                <img src="images/projects4.jpg" alt="Proyecto 4">
+                <div class="portfolio-info">
+                    <h3>Needle Art</h3>
+                    <p>Encargo #4</p>
+                </div>
+            </div>
+
+            <div class="portfolio-card">
+                <img src="images/projects5.jpg" alt="Proyecto 5">
+                <div class="portfolio-info">
+                    <h3>Needle Art</h3>
+                    <p>Encargo #5</p>
+                </div>
+            </div>
+
+            <div class="portfolio-card">
+                <img src="images/projects6.jpg" alt="Proyecto 6">
+                <div class="portfolio-info">
+                    <h3>Needle Art</h3>
+                    <p>Encargo #6</p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="contacto" id="contacto">
+
+        <div class="contacto-inner">
+
+            <p class="portfolio-subtitle">HABLEMOS</p>
+
+            <h2>¿Tienes un proyecto en mente?</h2>
+
+            <p class="contacto-desc">
+                Cada pieza es única. Contáctanos y creamos juntos algo especial.
+            </p>
+
+            <form class="contacto-form">
+
+                <div class="form-row">
+                    <input type="text" placeholder="Tu nombre" required>
+                    <input type="email" placeholder="Tu correo" required>
+                </div>
+
+                <textarea placeholder="Cuéntanos tu idea..." rows="5" required></textarea>
+
+                <button type="submit">Enviar mensaje</button>
+
+            </form>
+
+            <div class="contacto-footer">
+                <span>guake@needlefelting.com</span>
+                <span>·</span>
+                <span>Instagram: @guake_needlefelting</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================================= -->
+    <!-- SCRIPTS -->
+    <!-- ================================= -->
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
     <script type="module" src="main.js"></script>
 
 </body>
