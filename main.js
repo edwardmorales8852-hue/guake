@@ -180,3 +180,19 @@ window.addEventListener('resize', () => {
 
     renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2))
 })
+
+gsap.registerPlugin(ScrollTrigger)
+
+gsap.utils.toArray('.portfolio-card').forEach((card, index) => {
+    gsap.to(card, {
+        opacity: 1,
+        y: 0,
+        duration: 1.2,
+        delay: index * 0.15,
+        ease: 'power3.out',
+        scrollTrigger: {
+            trigger: card,
+            start: 'top 85%'
+        }
+    })
+})
